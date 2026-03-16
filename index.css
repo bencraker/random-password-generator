@@ -1,0 +1,183 @@
+/* Remove number input arrows (not my code)*/
+    input[type=number]::-webkit-inner-spin-button,
+    input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#title {
+    min-width: 700px;
+    margin: 0;
+    padding: 0
+}
+
+#main {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    min-width: 600px;
+    padding: 50px;
+    border-radius: 20px;
+    border: 1px solid mediumseagreen;
+    box-shadow: 0 0 100px mediumseagreen;
+}
+
+h1 {
+    margin: 0 0 24px 0;
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 100;
+}
+
+.accent-col {
+    color: mediumseagreen;
+    font-weight: 700;
+}
+
+h2 {
+    color: grey;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 0 24px 0;  
+    font-style: italic;
+}
+
+h3 {
+    color: mediumseagreen;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0 0 2px 0;  
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input[type="checkbox"] {
+    margin: 0 2px 0 0;
+    vertical-align: middle;
+    width: 18px;
+    height: 16px;
+    border: 1px solid mediumseagreen;
+    border-radius: 4px;
+    accent-color: mediumseagreen;
+    cursor: pointer;
+}
+
+/* hides default focus */
+input[type="number"]:focus {
+    outline: none; 
+}
+
+input[type="number"] {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 4px;;
+    color: mediumseagreen;
+    text-align: center;
+    padding: 8px;
+    width: 20px;
+}
+
+input[type="number"]:focus {
+    outline: none;
+}
+
+form label {
+    color: white;
+    font-size: 14px;
+    margin-left: 0px;;
+}
+
+#btn-gen-password {
+    background-color: transparent;
+    color: mediumseagreen;
+    width: fit-content;
+    padding: 8px 16px;
+    border: 1px solid mediumseagreen;
+    border-radius: 4px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+#btn-gen-password:hover {
+    background-color: mediumseagreen;
+    color: black;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid mediumseagreen;
+    margin: 20px 0;
+}
+
+.cnt-passwords {
+    display: flex;
+    gap: 12px;
+}
+
+.cnt-password-column {
+    width: 100%;
+}
+
+.cnt-password-holder {
+    height: 30px;
+    padding: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.field-label {
+    color: grey;
+    font-size: 12px;
+    margin: 8px 0
+}
+
+.password {
+    color: mediumseagreen;
+    padding: 0;
+    margin: auto 4px; 
+    vertical-align: middle;
+}
+
+.btn-copy {
+    border: 1px solid mediumseagreen;
+    border-radius: 4px;
+    background-color: transparent;
+    color: mediumseagreen;
+    cursor: pointer;
+}
+
+.btn-copy:hover {
+    background-color: mediumseagreen;
+    color: black;
+}
+
+footer {
+    font-size: 10px;
+    color: grey ;
+}
+
+a {
+    color: mediumseagreen;
+}

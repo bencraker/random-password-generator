@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="main">
+            <h1>Random Password</br><span class="accent-col">Generator</spans></h1>
+            <h2>Never use an insecure password again.</h2>
+            
+            <h3>Password Options:</h3>
+            <form>
+                <!-- <h3>Controls:</h3> -->
+                <div>
+                    <input id="inp-use-upper-letters" type="checkbox" checked>
+                    <label for="inp-use-upper-letters">Use Uppercase Characters</label>
+                </div>
+                <div>
+                    <input id="inp-use-lower-letters" type="checkbox" checked>
+                    <label for="inp-use-lower-letters">Use Lowercase Characters</label>
+                </div>
+                <div>
+                    <input id="inp-use-numbers" type="checkbox" checked>
+                    <label for="inp-use-numbers">Use Numbers</label>
+                </div>
+                <div>
+                    <input id="inp-use-specials" type="checkbox" checked>
+                    <label for="inp-use-specials">Use Specials</label>
+                </div>
+                </br>
+                <label for="inp-password-length">Password Length</label>
+                <input id="inp-password-length" type="number" value=15>
+            </form>
+
+            <button id="btn-gen-password">Generate Password</button>
+            <hr>
+
+            <div class="cnt-passwords">
+                <div class="cnt-password-column">
+                    <p class="field-label">Password 1</p>
+                    <div class="cnt-password-holder">
+                        <p id="password1" class="password"></p>
+                        <button class="btn-copy">Copy</button>
+                    </div>
+                </div>
+                <div class="cnt-password-column">
+                    <p class="field-label">Password 2</p>
+                    <div class="cnt-password-holder">
+                        <p id="password2" class="password"></p>
+                        <button class="btn-copy">Copy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>Developed by Ben Craker | See my other projects <a href="">here</a>.</footer>
+        <script src="index.js"></script>
+    </body>
+</html>
