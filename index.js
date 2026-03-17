@@ -8,7 +8,9 @@ const specials = ["~","`","!","@","#","$","%","^","&","*","(",")","_","-","+","=
 let generatePasswordButton = document.getElementById("btn-gen-password")
 let passwordOneEl = document.getElementById("password1")
 let passwordTwoEl = document.querySelector("#password2")
-let copyButton = document.querySelector(".btn-copy")
+let copyButtonOne = document.querySelector("#btn-copy-1")
+let copyButtonTwo = document.querySelector("#btn-copy-2")
+
 
 // generate random password
 function generatePassword() {    
@@ -50,8 +52,14 @@ generatePasswordButton.addEventListener("click", function() {
     passwordTwoEl.textContent = generatePassword()
 })
 
-copyButton.addEventListener("click", function() {
+copyButtonOne.addEventListener("click", function() {
     let copyText = document.getElementById("password1").textContent
+    console.log(copyText)
+    navigator.clipboard.writeText(copyText)
+})
+
+copyButtonTwo.addEventListener("click", function() {
+    let copyText = document.getElementById("password2").textContent
     console.log(copyText)
     navigator.clipboard.writeText(copyText)
 })
